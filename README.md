@@ -142,6 +142,7 @@ Markdown format:
 - FAIR Self-Supervision Benchmark [[pdf]](https://arxiv.org/abs/1905.01235) [[repo]](https://github.com/facebookresearch/fair_self_supervision_benchmark): various benchmark (and legacy) tasks for evaluating quality of visual representations learned by various self-supervision approaches.
 
 - How Well Do Self-Supervised Models Transfer? [[pdf]](https://arxiv.org/abs/2011.13377) [[repo]](https://github.com/linusericsson/ssl-transfer): A benchmark for evaluating self-supervision consisting of many-shot/few-shot recognition, object detection, surface normal estimation and semantic segmentation.
+- [arXiv Preprints Research MCP](https://www.mcpstamp.com/free-servers/arxiv-preprints-research-mcp/) - Free remote MCP server for searching self-supervised learning preprints and paper metadata on arXiv.
 
 #### 2015
 - Unsupervised Visual Representation Learning by Context Prediction.
