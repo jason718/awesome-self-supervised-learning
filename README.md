@@ -768,6 +768,11 @@ Markdown format:
   - Allan Jabri, Andrew Owens, Alexei A. Efros. *NeurIPS 2020 Oral*
   
  
+- Zero-shot World Models Are Developmentally Efficient Learners.
+  [[pdf]](https://arxiv.org/pdf/2604.10333)
+  [[code]](https://github.com/awwkl/ZWM)
+  - Khai Loong Aw, Klemen Kotar, Wanhee Lee, Seungwoo Kim, Khaled Jedoui, Rahul Venkatesh, Lilian Naing Chen, Michael C. Frank, and Daniel L. K. Yamins. *arXiv 2026*
+
 #### Benchmark code for video self-supervised learning
 - How Severe is Benchmark-Sensitivity in Video Self-Supervised Learning?
   [[pdf]](https://arxiv.org/abs/2203.14221) 
